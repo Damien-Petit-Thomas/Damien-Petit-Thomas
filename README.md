@@ -1,3 +1,5 @@
+**English** | [Français](https://github.com/Damien-Petit-Thomas/Damien-Petit-Thomas/blob/main/README.fr.md)
+
 # Damien Petit-Thomas
 
 DevOps engineer at a Paris-area healthtech company. I run infrastructure under HDS (French health data hosting certification) and ISO 27001 constraints.
